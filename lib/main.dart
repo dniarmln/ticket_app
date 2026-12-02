@@ -1,8 +1,7 @@
-import 'package:androidstudioproject/base/bottom_nav_bar.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
+import 'package:ticket_app/base/widgets/bottom_nav_bar.dart';
 
 void main() {
-
   runApp(const MyApp());
 }
 
@@ -11,13 +10,9 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-
-    return MaterialApp(
+    return const MaterialApp(
+      debugShowCheckedModeBanner: false,
       home: BottomNavBar(),
-     );
+    );
   }
 }
-
-//
-
-
